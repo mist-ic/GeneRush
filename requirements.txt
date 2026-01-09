@@ -1,0 +1,8 @@
+# Core Dependencies
+torch>=2.0.0
+genesis-world>=0.2.1
+rsl-rl-lib==2.2.4
+
+# Utilities
+numpy
+pickle5

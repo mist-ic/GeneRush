@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Training logs (keep structure, ignore large files)
+logs/*/events.*
+logs/*/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files (tracked with Git LFS or separately)
+*.pt
+*.pth
+*.pkl
+!models/**/*.pt
+!models/**/*.pkl
